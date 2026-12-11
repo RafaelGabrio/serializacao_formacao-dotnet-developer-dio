@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Nome_Produto": "Material de escritorio",
+    "Preco": 25.00,
+    "DataVenda": "2026-12-11T15:30:32.5011557-03:00"
+  },
+  {
+    "Id": 2,
+    "Nome_Produto": "Notebook",
+    "Preco": 1500.00,
+    "DataVenda": "2026-12-11T15:30:32.5011557-03:00"
+  }
+]
